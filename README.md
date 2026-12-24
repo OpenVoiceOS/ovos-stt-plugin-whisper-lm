@@ -28,6 +28,9 @@ The `kenlm` package on PyPI contains source code only, so the install compiles i
 The `kenlm` 0.3.0 source does not compile on Python 3.13 or later.
 For n-gram models, the [`whisper-lm-transformers` project page](https://pypi.org/project/whisper-lm-transformers/) asks for a recent KenLM from the KenLM source repository.
 
+The plugin also needs the `ffmpeg` program on the `PATH`.
+The pipeline uses it to decode the audio.
+
 ## Configuration
 
 Put this block in `mycroft.conf`:

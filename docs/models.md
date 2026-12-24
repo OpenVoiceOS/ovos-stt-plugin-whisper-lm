@@ -52,7 +52,7 @@ This table shows the automatic selection, without `lm_model`.
 | `gl` | `5gram-gl.bin` | `zuazo/whisper-medium-gl` |
 
 The n-gram files are large.
-The [model repository](https://huggingface.co/HiTZ/whisper-lm-ngrams) holds `5gram-eu.bin` (about 11 GB), `5gram-gl.bin` (8.4 GB), `5gram-ca.bin` (20 GB) and `5gram-es.bin` (13 GB).
+The [model repository](https://huggingface.co/HiTZ/whisper-lm-ngrams) holds `5gram-eu.bin` (11.1 GB), `5gram-gl.bin` (9.0 GB), `5gram-ca.bin` (20.4 GB) and `5gram-es.bin` (13.9 GB).
 
 ## Set the models
 
